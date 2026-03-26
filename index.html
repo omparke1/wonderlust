@@ -9,6 +9,7 @@
 <body>
 
     <header>
+        <a href="#intro">Main content</a>
         Destination Majorca
         Let Wonderlust Travel help you plan the trip of your dreams!
         Specializing in unforgettable experiences, we offer curated trips to the breathtaking island of Majorca, a hidden gem in the Mediterranean. Whether you crave sun-drenched beaches, charming villages, or thrilling outdoor adventures, our expert team will craft the perfect itinerary tailored just for you.
@@ -31,21 +32,23 @@
         <article>
             Majorca
             <section id="intro">
-
+                <a href="#plan-your-trip">Plan Your Trip</a>
                 Introduction
                 Imagine an island with turquoise blue waters, secret coves, soft golden sands, lush green foliage, rugged mountains, picturesque villages and a vibrant capital city. The island and its capital, Palma, are overflowing with character, while its beaches are famous all around the world, making it one of the most sought-after summer destinations.
                 <div>
-                <!--Responsive Image for Art Direction
-                    images/majorca-beach-square-s.jpg
-                    images/majorca-beach-vertical-m.jpg
-                    images/majorca-beach-horizontal-l.jpg
-
-                    404px, 920px, 1280px
-                    -->
+                
+                <picture>
+                    <source media="(min-width: 404px)" images/majorca-beach-square-s.jpg>
+                    <source media="(min-width: 920px)" images/majorca-beach-vertical-m.jpg>
+                    <source media="(min-width: 1280px)" images/majorca-beach-horizontal-l.jpg>
+                    <img src="images/majorca-beach-square-s.jpg" alt="An image of a beach overlook. The sun is setting over an ocean with mountains in the background."/>
+                </picture>
+                    
                     <small>Photo by <a href="https://unsplash.com/@charliefirth?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Charlie Firth</a> on <a href="https://unsplash.com/photos/sea-waves-crashing-on-shore-during-sunset-HQJIQjXq1HI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a></small>
                 </div>
             </section>
             <section id="plan-your-trip">
+                <a href="#testimonials">Testimonials</a>
                 Plan Your Trip
 
                 <section class="plan">
@@ -86,15 +89,22 @@
                 </section>
             </section>
             <section id="testimonials">
+                <a href="#about-your-destination">About Your Destination</a>
                 Testimonials
 
                 <section>
                     <!--Responsive Image for resolution switching
                         images/miranda-blake-L.png" 
-                        images/miranda-blake-S.png 404w
-                        images/miranda-blake-M.png 920w
-                        images/miranda-blake-L.png 1280w
+                        
+        
+                
                     -->
+                        <picture>
+                            <source media="(min-width: 404px)" images/miranda-blake-S.png>
+                            <source media="(min-width: 920px)" images/images/miranda-blake-M.png>
+                            <source media="(min-width: 1280px)" images/miranda-blake-L.png>
+                            <img src="images/miranda-blake-L.png" alt="Miranda blake looking off to the side of the screen">
+                        </picture>
                         <div>
                         Miranda Blake
                         <dl>
@@ -154,6 +164,7 @@
                 </section>
             </section>
             <section id="about-your-destination">
+                <a href="#contact-us">Contact Us</a>
                 About Your Destination
 
                 <section>
