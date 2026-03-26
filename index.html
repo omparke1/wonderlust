@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Wonderlust Travel- Destination Majorca</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
     <header>
-        <a href="#intro">Main content</a>
-        Destination Majorca
+        <a class="skip-button" href="#intro">Main content</a>
+        <h2>Destination Majorca</h2>
         Let Wonderlust Travel help you plan the trip of your dreams!
         Specializing in unforgettable experiences, we offer curated trips to the breathtaking island of Majorca, a hidden gem in the Mediterranean. Whether you crave sun-drenched beaches, charming villages, or thrilling outdoor adventures, our expert team will craft the perfect itinerary tailored just for you.
     </header>
     <nav>
-        Main Navigation
+        <h2>Main Navigation</h2>
         <input type="checkbox" id="dropdown">
         <label for="dropdown"><span></span></label>
         <ul>
@@ -24,15 +24,15 @@
                 Wonderlust Travel</a></li>
             <li><a href="#">Destinations</a></li>
             <li><a href="#">Inspirations</a></li>
-            <li><a href="#">Special</a></li>
-            <li><a href="#">Contact Us</a></li>
+            <li><a href="#about-your-destination">Special</a></li>
+            <li><a href="#contact-us">Contact Us</a></li>
         </ul>
     </nav>
     <main>
         <article>
-            Majorca
+            <a class="skip-button" href="#plan-your-trip">Plan Your Trip</a>
+            <h2>Majorca</h2>
             <section id="intro">
-                <a href="#plan-your-trip">Plan Your Trip</a>
                 Introduction
                 Imagine an island with turquoise blue waters, secret coves, soft golden sands, lush green foliage, rugged mountains, picturesque villages and a vibrant capital city. The island and its capital, Palma, are overflowing with character, while its beaches are famous all around the world, making it one of the most sought-after summer destinations.
                 <div>
@@ -47,10 +47,10 @@
                     <small>Photo by <a href="https://unsplash.com/@charliefirth?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Charlie Firth</a> on <a href="https://unsplash.com/photos/sea-waves-crashing-on-shore-during-sunset-HQJIQjXq1HI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a></small>
                 </div>
             </section>
-            <section id="plan-your-trip">
-                <a href="#testimonials">Testimonials</a>
-                Plan Your Trip
 
+            <a class="skip-button" href="#testimonials">Testimonials</a>
+            <h2>Plan Your Trip</h2>
+            <section id="plan-your-trip">
                 <section class="plan">
                     How to Get There
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-plane" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -88,16 +88,14 @@
                     <a href="#" title="Search for Restaurants">Search Food</a>
                 </section>
             </section>
+
             <section id="testimonials">
                 <a href="#about-your-destination">About Your Destination</a>
-                Testimonials
+                <h2>Testimonials</h2>
 
                 <section>
                     <!--Responsive Image for resolution switching
-                        images/miranda-blake-L.png" 
-                        
-        
-                
+                        images/miranda-blake-L.png"   
                     -->
                         <picture>
                             <source media="(min-width: 404px)" images/miranda-blake-S.png>
@@ -163,9 +161,11 @@
                     </div>
                 </section>
             </section>
+
+            <a class="skip-button" href="#contact-us">Contact Us</a>
+                <h2>About Your Destination</h2>
             <section id="about-your-destination">
-                <a href="#contact-us">Contact Us</a>
-                About Your Destination
+                
 
                 <section>
                     Size
@@ -229,8 +229,8 @@
             Contact Us <span id="required">(*required)</span>
             
                 <div>
-                    <label>First Name<span>*</span></label>
-                    <input>
+                    <label for="first-name">First Name<span>*</span></label>
+                    <input rel="text" type="text" name="first-name" required>
                 </div>
                 <div>
                     <label>Last Name<span>*</span></label>
