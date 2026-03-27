@@ -8,12 +8,6 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <a class="skip-button" href="#intro">Main content</a>
-        <h2>Destination Majorca</h2>
-        Let Wonderlust Travel help you plan the trip of your dreams!
-        Specializing in unforgettable experiences, we offer curated trips to the breathtaking island of Majorca, a hidden gem in the Mediterranean. Whether you crave sun-drenched beaches, charming villages, or thrilling outdoor adventures, our expert team will craft the perfect itinerary tailored just for you.
-    </header>
     <nav>
         <h2>Main Navigation</h2>
         <input type="checkbox" id="dropdown">
@@ -28,6 +22,13 @@
             <li><a href="#contact-us">Contact Us</a></li>
         </ul>
     </nav>
+    <header>
+        <a class="skip-button" href="#intro">Main content</a>
+        <h2>Destination Majorca</h2>
+        Let Wonderlust Travel help you plan the trip of your dreams!
+        Specializing in unforgettable experiences, we offer curated trips to the breathtaking island of Majorca, a hidden gem in the Mediterranean. Whether you crave sun-drenched beaches, charming villages, or thrilling outdoor adventures, our expert team will craft the perfect itinerary tailored just for you.
+    </header>
+
     <main>
         <article>
             <a class="skip-button" href="#plan-your-trip">Plan Your Trip</a>
@@ -91,7 +92,7 @@
 
             <section id="testimonials">
                 <a href="#about-your-destination">About Your Destination</a>
-                <h2>Testimonials</h2>
+                <h3>Testimonials</h3>
 
                 <section>
                     <!--Responsive Image for resolution switching
@@ -104,7 +105,7 @@
                             <img src="images/miranda-blake-L.png" alt="Miranda blake looking off to the side of the screen">
                         </picture>
                         <div>
-                        Miranda Blake
+                        <h4>Miranda Blake</h4>
                         <dl>
                             <dt>Traveling From:</dt>
                             <dd>London, England</dd>
@@ -113,14 +114,16 @@
                     </div>
                 </section>
                 <section>
-                    <!--Responsive Image for resolution switching
-                        images/max-winter-L.png
-                        images/max-winter-S.png 404w
-                        images/max-winter-M.png 920w
-                        images/max-winter-L.png 1280w
-                    -->
+                    <!--Responsive Image for resolution switching-->
+                    <picture>
+                        <source media="(min-width: 404px)" images/max-winter-S.png>
+                        <source media="(min-width: 920px)" images/max-winter-M.png>
+                        <source media="(min-width: 1280px)" images/max-winter-L.png>
+                        <img src="images/max-winter-L.png" alt="Max winter">
+                    </picture>
+                    
                         <div>
-                        Max Winter
+                        <h4>Max Winter</h4>
                         <dl>
                             <dt>Traveling From:</dt>
                             <dd>Berlin, Germany</dd>
@@ -129,14 +132,15 @@
                     </div>
                 </section>
                 <section>
-                    <!--Responsive Image for resolution switching
-                        images/ines-villegoes-L.png
-                        images/ines-villegoes-S.png 404w
-                        images/ines-villegoes-M.png 920w
-                        images/ines-villegoes-L.png 1280w 
-                    -->
+                    <!--Responsive Image for resolution switching-->
+                        <pictures>
+                        <source media="(min-width:404px)" images/ines-villegoes-S.png>
+                        <source media="(min-width: 920px)" images/ines-villegoes-M.png>
+                        <source media="(min-width: 1280px)" images/ines-villegoes-L.png>
+                        <img src="images/ines-villegoes-L.png" alt="Picture of Ines Villegoes">
+                        </pictures>
                     <div>
-                        Inés Villegoes
+                        <h4>Inés Villegoes</h4>
                         <dl>
                             <dt>Traveling From:</dt>
                             <dd>Barcelona, Spain</dd>
@@ -145,14 +149,15 @@
                     </div>
                 </section>
                 <section>
-                    <!--Responsive Image for resolution switching
-                        images/carmen-lorenzo-L.png
-                        images/carmen-lorenzo-S.png 404w
-                        images/carmen-lorenzo-M.png 920w
-                        images/carmen-lorenzo-L.png 1280w
-                    -->
+                    <!--Responsive Image for resolution switching-->
+                        <picture>
+                        <source media="(min-width: 404px)" images/carmen-lorenzo-S.png>
+                        <source media="(min-width: 920px)" images/carmen-lorenzo-M.png>
+                        <source media="(min-width: 1280px)"images/carmen-lorenzo-L.png>
+                        <img src="images/carmen-lorenzo-L.png" alt="Picture of Carmen Lorenzo">
+                        </picture>
                         <div>
-                        Carmen Lorenzo
+                        <h4>Carmen Lorenzo</h4>
                         <dl>
                             <dt>Traveling From:</dt>
                             <dd>Madrid, Spain</dd>
@@ -163,12 +168,12 @@
             </section>
 
             <a class="skip-button" href="#contact-us">Contact Us</a>
-                <h2>About Your Destination</h2>
+                <h3>About Your Destination</h3>
             <section id="about-your-destination">
                 
 
                 <section>
-                    Size
+                    <h4>Size</h4>
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-ruler-2" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
                         <path d="M17 3l4 4l-14 14l-4 -4z" />
@@ -183,7 +188,7 @@
                     </dl>
                 </section>
                 <section>
-                    Elevation
+                    <h4>Elevation</h4>
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-arrow-top-bar" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
                         <line x1="12" y1="21" x2="12" y2="3" />
@@ -196,7 +201,7 @@
                     </dl>
                 </section>
                 <section>
-                    Location
+                    <h4>Location</h4>
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-map-pin" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
                         <circle cx="12" cy="11" r="3" />
@@ -208,7 +213,7 @@
                     </dl>
                 </section>
                 <section>
-                    Population
+                    <h4>Population</h4>
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-users" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
                         <circle cx="9" cy="7" r="4" />
@@ -226,70 +231,71 @@
     </main>
     <footer>
         <section id="contact-us">
-            Contact Us <span id="required">(*required)</span>
-            
+            <h3>Contact Us <span id="required">(*required)</span></h3>
+            <form>
                 <div>
                     <label for="first-name">First Name<span>*</span></label>
-                    <input rel="text" type="text" name="first-name" required>
+                    <input id="first-name" type="text" name="first-name" required>
                 </div>
                 <div>
-                    <label>Last Name<span>*</span></label>
-                    <input>
+                    <label for="last-name">Last Name<span>*</span></label>
+                    <input id="last-name" type="text" name="last-name" required>
                 </div>
                 <div>
-                    <label>Email<span>*</span></label>
-                    <input>
+                    <label for="contact-email">Email<span>*</span></label>
+                    <input id="contact-email" type="email" name="contact-email" required>
                 </div>
                 <div>
-                    <label>Phone<span>*</span></label>
-                    <input>
+                    <label for="contact-phone">Phone<span>*</span></label>
+                    <input id="contact-phone" name="contact-phone" type="tel" required>
                 </div>
                 <fieldset id="preferred-contact">
                 <legend>Preferred Contact Method<span>*</span></legend>
                     <div> 
-                        <input>
-                        <label>Email</label>
+                        <input type="radio" name="radio-select" id="radio-email" required>
+                        <label for="radio-select">Email</label>
                     </div>
                     <div>
-                        <input>
-                        <label>Text</label>
+                        <input type="radio" name="radio-select" id="radio-text" required>
+                        <label for="radio-select">Text</label>
                     </div>
                     <div>
-                        <input>
-                        <label>Phone</label>
+                        <input name="radio-select" type="radio" id="radio-phone" required>
+                        <label for="radio-select">Phone</label>
                     </div>
                 </fieldset>
                 <fieldset id="destination">
                     <legend>Destination<span>*</span></legend>
-                    <select id="select-destination">
-                        <option>Choose</option>
-                        <option>Barcelona</option>
-                        <option>Granada</option>
-                        <option>Ibiza</option>
-                        <option>Madrid</option>
-                        <option>Majorca</option>
-                        <option>Seville</option>
-                        <option>Tenerife</option>
-                        <option>Valencia</option>
-                        <option>Other</option>
+                    <select id="select-destination" required>
+                        <option value="">Choose</option>
+                        <option value="barcelona">Barcelona</option>
+                        <option value="granada">Granada</option>
+                        <option value="ibiza">Ibiza</option>
+                        <option value="madrid">Madrid</option>
+                        <option value="majorca">Majorca</option>
+                        <option value="seville">Seville</option>
+                        <option value="tenerife">Tenerife</option>
+                        <option value="valencia">Valencia</option>
+                        <option value="other">Other</option>
                     </select>
                 </fieldset>
                 <fieldset id="travelTime">
                     <legend>Travel Time<span>*</span></legend>
-                    <select id="select-travel-time">
-                        <option>Choose</option>
-                        <option>Fall</option>
-                        <option>Winter</option>
-                        <option>Spring</option>
-                        <option>Summer</option>
-                        <option>Flexible</option>
+                    <select id="select-travel-time" required>
+                        <option value="">Choose</option>
+                        <option value="fall">Fall</option>
+                        <option value="winter">Winter</option>
+                        <option value="spring">Spring</option>
+                        <option value="summer">Summer</option>
+                        <option value="flexible">Flexible</option>
                     </select>
                 </fieldset>
-                <input>
+                <input type="submit" id="submit" value="submit">
+            </form>
             
         </section>
         <section id="legal">
-            Legal
+            <h2>Legal</h2>
             <small>Copyright 2021 Wonderlust</small>
             <a href="#">Privacy Statement</a>
             <a href="#">Terms of Service</a>
