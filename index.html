@@ -39,10 +39,10 @@
                 <div>
                 
                 <picture>
-                    <source media="(min-width: 404px)" images/majorca-beach-square-s.jpg>
-                    <source media="(min-width: 920px)" images/majorca-beach-vertical-m.jpg>
-                    <source media="(min-width: 1280px)" images/majorca-beach-horizontal-l.jpg>
-                    <img src="images/majorca-beach-square-s.jpg" alt="An image of a beach overlook. The sun is setting over an ocean with mountains in the background."/>
+                    <source media="(min-width: 404px)" srcset="images/majorca-beach-square-s.jpg">
+                    <source media="(min-width: 920px)" srcset="images/majorca-beach-vertical-m.jpg">
+                    <source media="(min-width: 1280px)" srcset="images/majorca-beach-horizontal-l.jpg">
+                    <img src="images/majorca-beach-square-s.jpg" alt="An image of a beach overlook. The sun is setting over an ocean with mountains in the background.">
                 </picture>
                     
                     <small>Photo by <a href="https://unsplash.com/@charliefirth?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Charlie Firth</a> on <a href="https://unsplash.com/photos/sea-waves-crashing-on-shore-during-sunset-HQJIQjXq1HI?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a></small>
@@ -50,8 +50,8 @@
             </section>
 
             <a class="skip-button" href="#testimonials">Testimonials</a>
-            <h3>Plan Your Trip</h3>
             <section id="plan-your-trip">
+                <h3>Plan Your Trip</h3>
                 <section class="plan">
                     <h4>How to Get There</h4>
                     <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-plane" width="100" height="100" viewBox="0 0 24 24" stroke-width="1" stroke="#1B263B" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -99,9 +99,9 @@
                         images/miranda-blake-L.png"   
                     -->
                         <picture>
-                            <source media="(min-width: 404px)" images/miranda-blake-S.png>
-                            <source media="(min-width: 920px)" images/images/miranda-blake-M.png>
-                            <source media="(min-width: 1280px)" images/miranda-blake-L.png>
+                            <source media="(min-width: 404px)" srcset="images/miranda-blake-S.png">
+                            <source media="(min-width: 920px)" srcset="images/images/miranda-blake-M.png">
+                            <source media="(min-width: 1280px)" srcset="images/miranda-blake-L.png">
                             <img src="images/miranda-blake-L.png" alt="Miranda blake looking off to the side of the screen">
                         </picture>
                         <div>
@@ -116,9 +116,9 @@
                 <section>
                     <!--Responsive Image for resolution switching-->
                     <picture>
-                        <source media="(min-width: 404px)" images/max-winter-S.png>
-                        <source media="(min-width: 920px)" images/max-winter-M.png>
-                        <source media="(min-width: 1280px)" images/max-winter-L.png>
+                        <source media="(min-width: 404px)" srcset="images/max-winter-S.png">
+                        <source media="(min-width: 920px)" srcset="images/max-winter-M.png">
+                        <source media="(min-width: 1280px)" srcset="images/max-winter-L.png">
                         <img src="images/max-winter-L.png" alt="Max winter">
                     </picture>
                     
@@ -133,12 +133,12 @@
                 </section>
                 <section>
                     <!--Responsive Image for resolution switching-->
-                        <pictures>
-                        <source media="(min-width:404px)" images/ines-villegoes-S.png>
-                        <source media="(min-width: 920px)" images/ines-villegoes-M.png>
-                        <source media="(min-width: 1280px)" images/ines-villegoes-L.png>
+                        <picture>
+                        <source media="(min-width:404px)" srcset="images/ines-villegoes-S.png">
+                        <source media="(min-width: 920px)" srcset="images/ines-villegoes-M.png">
+                        <source media="(min-width: 1280px)" srcset="images/ines-villegoes-L.png">
                         <img src="images/ines-villegoes-L.png" alt="Picture of Ines Villegoes">
-                        </pictures>
+                        </picture>
                     <div>
                         <h4>Inés Villegoes</h4>
                         <dl>
@@ -151,9 +151,9 @@
                 <section>
                     <!--Responsive Image for resolution switching-->
                         <picture>
-                        <source media="(min-width: 404px)" images/carmen-lorenzo-S.png>
-                        <source media="(min-width: 920px)" images/carmen-lorenzo-M.png>
-                        <source media="(min-width: 1280px)"images/carmen-lorenzo-L.png>
+                        <source media="(min-width: 404px)" srcset="images/carmen-lorenzo-S.png">
+                        <source media="(min-width: 920px)" srcset="images/carmen-lorenzo-M.png">
+                        <source media="(min-width: 1280px)" srcset="images/carmen-lorenzo-L.png">
                         <img src="images/carmen-lorenzo-L.png" alt="Picture of Carmen Lorenzo">
                         </picture>
                         <div>
@@ -168,9 +168,8 @@
             </section>
 
             <a class="skip-button" href="#contact-us">Contact Us</a>
-                <h3>About Your Destination</h3>
             <section id="about-your-destination">
-                
+            <h3>About Your Destination</h3>  
 
                 <section>
                     <h4>Size</h4>
@@ -253,15 +252,15 @@
                 <legend>Preferred Contact Method<span>*</span></legend>
                     <div> 
                         <input type="radio" name="radio-select" id="radio-email" required>
-                        <label for="radio-select">Email</label>
+                        <label for="radio-email">Email</label>
                     </div>
                     <div>
                         <input type="radio" name="radio-select" id="radio-text" required>
-                        <label for="radio-select">Text</label>
+                        <label for="radio-text">Text</label>
                     </div>
                     <div>
                         <input name="radio-select" type="radio" id="radio-phone" required>
-                        <label for="radio-select">Phone</label>
+                        <label for="radio-phone">Phone</label>
                     </div>
                 </fieldset>
                 <fieldset id="destination">
